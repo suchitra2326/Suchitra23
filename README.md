@@ -1,19 +1,26 @@
-<h1 align="center">Hi 👋, I'm Suchitra Ajjarapu</h1>
-<h3 align="center">Computational Biologist | Bioinformatics | Multi-Omics | Molecular Simulations</h3>
+Hi 👋, I'm Suchitra Ajjarapu
 
-- 🔬 I’m currently working on **Multi-omics biomarker discovery in ovarian cancer using TCGA datasets**
+Translational Scientist | Computational Biology | Multi-Omics | Assay Development | Drug Discovery
 
-- 🌱 I’m currently learning **Advanced AI applications in cancer genomics**
+Research professional with 5+ years of experience spanning assay development, laboratory automation, computational biology, and biomarker discovery. My work integrates transcriptomics, multi-omics analysis, molecular simulations, and translational research workflows for oncology and drug discovery applications.
 
-- 🤝 I’m looking to collaborate on **Computational biology and cancer genomics projects**
+🔬 Current Focus:
+- Multi-omics biomarker discovery in ovarian cancer
+- RNA-seq and TCGA-based transcriptomics
+- Computational drug discovery and molecular simulations
+- Translational cancer biology
 
-- 👨‍💻 All of my projects are available at  
-  👉 https://github.com/suchitra2326
+🧬 Technical Expertise:
+RNA-seq | WGCNA | TCGA | GSEA | Cytoscape | Molecular Docking | Molecular Dynamics | R | Bioconductor | HTS Assays | MSD | ELISA | JESS | Cell-Based Assays
 
-- 💬 Ask me about **Multi-omics analysis, Molecular Docking, Molecular Dynamics, Survival Analysis**
+📂 Featured Projects:
+- Multi-omics Biomarker Discovery in Ovarian Cancer
+- RNA-seq Analysis Workflow
+- Computational Drug Discovery Pipeline
 
-- 📫 Reach me at **ajjarapusuchitra@gmail.com**
+🤝 Open to collaborations in computational biology, translational oncology, and biomarker discovery.
 
+📫 Contact: ajjarapusuchitra@gmail.com
 ---
 
 
